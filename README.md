@@ -2,6 +2,11 @@
 
 Sual yaradıb seçimləri müqayisə etmək üçün sadə tətbiq.
 
+## Linklər
+- Canlı demo: https://decision-board-mu.vercel.app/
+- GitHub: https://github.com/xalidddev/decision-board
+- Demo video: https://decision-board-mu.vercel.app/Decision_Board_Demo.mp4
+
 ## Texnologiyalar
 React, Vite, Tailwind CSS v4, localStorage
 
@@ -31,3 +36,6 @@ ona görə sürətli ikiqat klik ikinci dəfə sayılmır.
 
 Faiz hər seçimin seçim tarixçəsindəki payını göstərir. İstifadəçi A, B, A seçərsə,
 bunlar üç ayrı qərar dəyişikliyi sayılır. Yuvarlaqlaşdırmaya görə cəm 99% və ya 101% ola bilər.
+
+
+

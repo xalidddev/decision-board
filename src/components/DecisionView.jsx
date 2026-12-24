@@ -3,7 +3,7 @@ import AddForm from './AddForm'
 import OptionItem from './OptionItem'
 import TrashIcon from './TrashIcon'
 
-function DecisionView({ decision, dark, onTheme, onUpdate, onDelete }) {
+function DecisionView({ decision, dark, onTheme, onUpdate, onDelete, titleTaken }) {
   const { id, title, options, lastChoiceId } = decision
   const [selectedId, setSelectedId] = useState(lastChoiceId)
   const [editing, setEditing] = useState(false)
@@ -50,6 +50,7 @@ function DecisionView({ decision, dark, onTheme, onUpdate, onDelete }) {
         {editing ? (
           <AddForm button="Save" start={title} placeholder="Your question" onCancel={() => setEditing(false)}
             onAdd={(value) => {
+              if (titleTaken(value, id)) return 'This decision already exists'
               onUpdate(id, (d) => ({ ...d, title: value }))
               setEditing(false)
             }} />

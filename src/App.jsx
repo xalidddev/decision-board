@@ -65,7 +65,8 @@ function App() {
           onSelect={selectDecision} onAdd={addDecision} onTheme={() => setDark(!dark)} />
 
         {active ? (
-          <DecisionView key={active.id} decision={active} dark={dark} onTheme={() => setDark(!dark)} onUpdate={updateDecision} onDelete={deleteDecision} />
+          <DecisionView key={active.id} decision={active} dark={dark} onTheme={() => setDark(!dark)} onUpdate={updateDecision} onDelete={deleteDecision}
+            titleTaken={(name, skipId) => decisions.some((d) => d.id !== skipId && d.title.toLowerCase() === name.toLowerCase())} />
         ) : (
           <div className="flex min-h-[300px] flex-1 flex-col items-center justify-center gap-[8px] text-center">
             <h2 className="text-[20px] font-bold">No decisions yet</h2>
